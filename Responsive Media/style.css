@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.AB{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   background-color: #56009c91;
+    padding: 15px 40px;
+}
+
+.logo{
+    color: white;
+}
+
+.menu a{
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+
+.hero-text{
+    background-color: whitesmoke;
+    text-align: center;
+    padding: 50px;
+}
+
+button{
+        margin-top: 15px;
+    padding: 10px 20px;
+    background: blue;
+    color: white;
+    border: none;
+    text-transform: capitalize;
+}
+/* 
+services */
+
+.Services{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.design{
+    width: 400px;
+    text-align: center;
+    padding: 20px;
+    background-color: #f4f4f4;
+    margin-left: 15px;
+    border-radius: 5px;
+}
+
+.last{
+    text-align: center;
+}
+
+footer{
+    text-align: center;
+    background-color: #56009c91;
+    color: white;
+    padding: 25px;
+    margin-top: 10%;
+    font-weight: bold;
+}
+
+@media(max-width:600px){
+    .AB{
+        flex-direction: column;
+    }
+    
+    .menu{
+        margin-top: 10px;
+    }
+
+    .Services{
+        flex-direction: column;
+        padding: 30px 20px ;
+    }
+
+    .hero-text{
+        padding: 50px 15px;
+    }
+}
+
